@@ -1,0 +1,79 @@
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: none;
+}
+::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 5px;
+}
+.sidebar:hover::-webkit-scrollbar-thumb {
+  background: #717171;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #888;
+}
+
+.thumbnail {
+  position: relative;
+}
+.thumbnail .video-time {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 400;
+  background-color: rgba(51, 50, 50, 0.7);
+  padding: 2px;
+  border-radius: 5px;
+}
+
+.thumbnail img {
+  width: 100%;
+  border-radius: 8px;
+}
+.thumbnail img:hover {
+  border-radius: 0px;
+}
+.video-details {
+  display: flex;
+  align-items: top;
+  margin-top: 7px;
+}
+.video-title-contents {
+  width: 100%;
+}
+.channel-logo img {
+  width: 100%;
+  border-radius: 50%;
+}
+.channel-logo {
+  width: 40px;
+  margin-right: 10px;
+}
+.channel-name {
+  margin-top: 5px;
+  font-size: 14px;
+  letter-spacing: -0.5px;
+}
+.views-upload {
+  margin-top: 2px;
+  font-size: 14px;
+  letter-spacing: -0.5px;
+}
+.main-videos {
+  margin-top: 80px;
+  column-gap: 10px;
+  row-gap: 15px;
+  display: grid;
+  width: 100%;
+  align-items: top;
+  grid-template-columns: 1fr 1fr 1fr;
+  background-color: rgb(248, 248, 248);
+}
+.video {
+  cursor: pointer;
+  flex-direction: column;
+}
